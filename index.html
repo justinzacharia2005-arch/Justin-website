@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --bg-alt: #1f2833;
+      --accent: #66fcf1;
+      --accent-soft: #45a29e;
+      --text: #c5c6c7;
+      --text-strong: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* NAVBAR */
+    header {
+      background: #000;
+      border-bottom: 1px solid #222;
+      padding: 15px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo img {
+      height: 90px; /* doubled from 45px */
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* HERO SECTION */
+    #home {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    #home img {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      border: 3px solid var(--accent);
+      object-fit: cover;
+    }
+
+    /* PROJECT PREVIEW */
+    #preview {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--bg-alt);
+      border-radius: 10px;
+      padding: 15px;
+      cursor: pointer;
+      border: 1px solid #222;
+      transition: 0.2s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-soft);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .project-card h3 {
+      margin-top: 10px;
+      color: var(--text-strong);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--bg-alt);
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid #222;
+      margin-top: 40px;
+    }
+
+    footer img {
+      width: 35px;
+      margin: 0 10px;
+      filter: none; /* FIXED */
+    }
+
+    footer .copyright {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: var(--text);
+      border-top: 1px solid #333;
+      padding-top: 15px;
+    }
+
+    /* CONTACT POPUP — FIXED CENTERING */
+    #contactModal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(4px);
+      justify-content: center; /* FIXED */
+      align-items: center;     /* FIXED */
+      z-index: 9999;
+    }
+
+    #contactModal .modal-content {
+      background: var(--bg-alt);
+      padding: 30px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      border: 1px solid #222;
+    }
+
+    #contactModal img {
+      width: 40px;
+      margin: 10px;
+      filter: none; /* FIXED */
+    }
+
+    #closeModal {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: var(--accent);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="img/JZ.avif" alt="Logo">
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About Me</a>
+    <a href="#" id="contactBtn">Contact</a>
+  </div>
+</header>
+
+<section id="home">
+  <div>
+    <h1 style="color: var(--text-strong);">Justin Zacharia</h1>
+    <h2 style="color: var(--accent-soft);">Purdue University Mechanical Engineering</h2>
+
+    <p>
+      I am a Mechanical Engineering student at Purdue University exploring my passion for roller coaster engineering and theme park design. I am actively involved in hands on engineering projects at Purdue through the Theme Park Engineering and Design club and my coursework.
+    </p>
+  </div>
+
+  <img src="img/Headshot.jpg" alt="Your Photo">
+</section>
+
+<section id="preview">
+  <h2 style="color: var(--text-strong); margin-bottom: 10px;">Project Categories</h2>
+
+  <div class="project-grid">
+
+    <!-- CLUB PROJECT -->
+    <div class="project-card" onclick="location.href='projects.html#club-projects'">
+      <h3 style="color: var(--accent-soft); margin-bottom: 8px;">Club Projects</h3>
+      <img src="img/JWTT.jpeg" alt="3D Printed Roller Coaster">
+      <p>3D Printed Roller Coaster</p>
+    </div>
+
+    <!-- PERSONAL PROJECT -->
+    <div class="project-card" onclick="location.href='projects.html#personal-projects'">
+      <h3 style="color: var(--accent-soft); margin-bottom: 8px;">Personal Projects</h3>
+      <img src="img/JZOC.avif" alt="Backyard Coaster">
+      <p>Backyard Hand Built Coaster</p>
+    </div>
+
+    <!-- SCHOOL PROJECT -->
+    <div class="project-card" onclick="location.href='projects.html#school-projects'">
+      <h3 style="color: var(--accent-soft); margin-bottom: 8px;">School Projects</h3>
+      <img src="img/EESP.jpg" alt="Audio Equalizer">
+      <p>Audio Equalizer Class Project</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <h3>Contact Me</h3>
+  <p>Email: <strong>JustinZacharia2005@gmail.com</strong></p>
+  <div>
+    <a href="https://www.youtube.com/@justinzacharia5369" target="_blank">
+      <img src="img/Youtube.webp">
+    </a>
+    <a href="https://www.instagram.com/justin.zacharia1/" target="_blank">
+      <img src="img/instagram.avif">
+    </a>
+    <a href="https://www.linkedin.com/in/justin-zacharia/" target="_blank">
+      <img src="img/LinkedIn.webp">
+    </a>
+  </div>
+  <div class="copyright">
+    <p>&copy; 2026 <strong>Justin Zacharia</strong>. All Rights Reserved.</p>
+  <p>Website designed by Justin Zacharia with technical assistance from Google Gemini.</p>
+  <p class="legal-notice">All featured project media, trademarks, logos and organization names belong to their respective owners. Materials presented on this site are displayed strictly for personal portfolio, educational and professional demonstration purposes.</p>
+</footer>
+
+<!-- CONTACT POPUP -->
+<div id="contactModal">
+  <div class="modal-content">
+    <h2>Contact Info</h2>
+
+    <p><strong>Email:</strong> JustinZacharia2005@gmail.com</p>
+    <p><strong>Phone:</strong> 301-525-5071</p>
+
+    <div>
+      <a href="https://www.youtube.com/@justinzacharia5369" target="_blank">
+        <img src="img/Youtube.webp">
+      </a>
+      <a href="https://www.instagram.com/justin.zacharia1/" target="_blank">
+        <img src="img/instagram.avif">
+      </a>
+      <a href="https://www.linkedin.com/in/justin-zacharia/" target="_blank">
+        <img src="img/LinkedIn.webp">
+      </a>
+    </div>
+
+    <button id="closeModal">Close</button>
+  </div>
+</div>
+
+<script>
+  const contactBtn = document.getElementById("contactBtn");
+  const contactModal = document.getElementById("contactModal");
+  const closeModal = document.getElementById("closeModal");
+
+  contactBtn.onclick = () => contactModal.style.display = "flex";
+  closeModal.onclick = () => contactModal.style.display = "none";
+
+  window.onclick = (e) => {
+    if (e.target === contactModal) contactModal.style.display = "none";
+  };
+</script>
+
+</body>
+</html>

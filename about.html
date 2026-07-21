@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Me - Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --bg-alt: #1f2833;
+      --accent: #66fcf1;
+      --accent-soft: #45a29e;
+      --text: #c5c6c7;
+      --text-strong: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* NAVBAR */
+    header {
+      background: #000;
+      border-bottom: 1px solid #222;
+      padding: 15px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo img {
+      height: 90px; /* doubled size */
+    }
+
+    .nav-links a {
+      margin-left: 20px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* ABOUT SECTION */
+    .about-container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      color: var(--text-strong);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--accent-soft);
+      margin-bottom: 20px;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    /* EXPANDABLE SECTIONS */
+    details {
+      background: var(--bg-alt);
+      border-radius: 10px;
+      border: 1px solid #222;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 1.2rem;
+      color: var(--text-strong);
+      font-weight: bold;
+    }
+
+    summary:hover {
+      color: var(--accent);
+    }
+
+    /* CONTACT POPUP */
+    #contactModal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(4px);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    #contactModal .modal-content {
+      background: var(--bg-alt);
+      padding: 30px;
+      border-radius: 10px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      border: 1px solid #222;
+    }
+
+    #contactModal h2 {
+      color: var(--text-strong);
+      margin-bottom: 15px;
+    }
+
+    #contactModal p {
+      color: var(--text);
+      margin: 8px 0;
+    }
+
+    #contactModal img {
+      width: 40px;
+      margin: 10px;
+    }
+
+    #closeModal {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: var(--accent);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="logo">
+    <img src="img/JZ.avif" alt="Logo">
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About Me</a>
+    <a href="#" id="contactBtn">Contact</a>
+  </div>
+</header>
+
+<!-- ABOUT SECTION -->
+<div class="about-container">
+  <h1>About Me</h1>
+  <h2>Justin Zacharia</h2>
+
+  <p>
+    Hi, I’m Justin Zacharia. Ever since I was little, I have been interested in how things work, especially if it involves mechanical systems or a chance to build something. Whether it was taking apart everyday objects, sketching ideas for rides, or learning how to make something work just a little better, I have always been interested in the design of the world around me. This is what led to my passion for roller coasters and engineering projects.
+  </p>
+
+  <p>
+    Today, I’m a Mechanical Engineering student at Purdue University and a member of the John Martinson Honors College majoring in mechanical engineering and minoring in themed entertainment design. My background consists of CAD modeling in SolidWorks, Fusion and Siemens NX, CNC machining, laser cutting, product data management, and rapid prototyping. My internship with Bohler strengthened my technical precision from the civil engineering side by working on site plans, truck turn analyses, construction documents and concept layouts for large scale developments like Costco, Brookfield and Walmart.
+  </p>
+
+  <p>
+    I’m also involved in the Theme Park Engineering & Design Club at Purdue where I’ve worked on coaster themed design challenges, full working ride models, themed entertainment design competitions, concept generation and engineering documentation. 
+  </p>
+
+  <p>
+    Outside the classroom, I’ve invested hundreds of hours in leadership and service, from tutoring younger students, to teaching piano to students of all ages through non-profit organizations. These roles have improved my communication, teamwork and project management skills which I carry into every engineering challenge.
+  </p>
+
+  <p>
+    Every day, I’m excited to learn more, take on new problems and push myself toward a career in ride engineering whether I’m building, analyzing, designing or dreaming up the next project that brings people joy.
+  </p>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <details>
+  <summary>Professional Experience</summary>
+  <div class="project-content">
+
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Bohler — Staff Engineer Intern (May 2026 – August 2026)</h3>
+    <ul>
+      <li>Returned to Bohler after earning a return offer from the 2025 internship.</li>
+      <li>Delivered precise engineering work while meeting strict client deadlines.</li>
+      <li>Managed multiple projects simultaneously in a fast‑paced environment.</li>
+      <li>Mentored a new intern, providing guidance on engineering tasks and company processes to help them integrate quickly into the team.</li>
+    </ul>
+
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Bohler — Staff Engineer Intern (May 2025 – August 2025)</h3>
+    <ul>
+      <li>Utilized AutoCAD Civil 3D to produce site, grading, and utility plans supporting construction contract documents.</li>
+      <li>Coordinated with civil design engineers to resolve markups and implement design revisions across site plans.</li>
+      <li>Performed engineering calculations and produced sight‑distance profiles in accordance with VDOT standards.</li>
+      <li>Assisted with stormwater management and utility coordination on commercial site development projects.</li>
+      <li>Used vehicle‑tracking software to ensure proper delivery truck circulation on proposed commercial developments.</li>
+    </ul>
+
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Lakewood Country Club — Aquatics Supervisor (May 2020 – August 2023)</h3>
+    <ul>
+      <li>Oversaw all aquatics operations, ensuring adherence to safety policies and regulations.</li>
+      <li>Developed training aids and new instructional techniques for swim instruction.</li>
+      <li>Engineered lifeguard chair umbrella stands to improve reliability and safety.</li>
+    </ul>
+
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">The Tacy Foundation — Chief Intern & Piano Pals for Kids (2022 – 2024)</h3>
+    <ul>
+      <li>Performed piano concerts for hospital patients and senior‑living residents to provide comfort and entertainment.</li>
+      <li>Served as head instructor teaching piano lessons to seniors in assisted‑living facilities.</li>
+      <li>Led a team providing piano instruction to underprivileged students at Brown Station Elementary.</li>
+      <li>Developed individualized lesson plans tailored to each student’s needs.</li>
+    </ul>
+
+  </div>
+</details>
+
+
+  <!-- SKILLS & CERTIFICATIONS -->
+  <details>
+  <summary>Skills & Certifications</summary>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Computer Aided Design</h3>
+    <ul>
+      <li>SolidWorks</li>
+      <li>Autodesk Civil 3D</li>
+      <li>Bluebeam Review</li>
+      <li>Autodesk Fusion</li>
+      <li>Siemens NX</li>
+      <li>NoLimits 2</li>
+      <li>Autodesk Vehicle Tracking</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Civil Engineering Concepts (Professional Exposure)</h3>
+    <ul>
+      <li>Site Grading</li>
+      <li>Utility Layout</li>
+      <li>Stormwater Management</li>
+      <li>Site Layout Design and Drafting</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Programming Languages</h3>
+    <ul>
+      <li>Python</li>
+      <li>MATLAB</li>
+      <li>Lua Scripting</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Technical & Manufacturing Skills</h3>
+    <ul>
+      <li>3D Printing</li>
+      <li>Laser Cutting</li>
+      <li>Power Tool Operation</li>
+      <li>Hand Tools Proficiency</li>
+      <li>Sheet Metal Fabrication</li>
+      <li>Machining & CNC Operation</li>
+      <li>Assembly & Joinery</li>
+      <li>Manual Lathe Operation</li>
+      <li>Manual Mill Operation</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Professional Skills</h3>
+    <ul>
+      <li>Microsoft 365 (Excel, Word, PowerPoint)</li>
+      <li>Google Workspace (Sheets, Docs, Slides)</li>
+      <li>Smartsheet</li>
+      <li>Problem Solving</li>
+      <li>Organization</li>
+      <li>Attention to Detail</li>
+      <li>Technical Documentation</li>
+      <li>Project Coordination</li>
+      <li>Team Collaboration</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Certifications</h3>
+    <ul>
+      <li>International Association of Amusement Parks and Attractions (IAAPA) Member</li>
+      <li>American Red Cross First Aid Certification</li>
+      <li>CPR Certified</li>
+      <li>Lifeguard Certified</li>
+      <li>Question, Persuade, Refer (QPR) Gatekeeper Certificate</li>
+    </ul>
+  </div>
+
+  <div class="experience-card">
+    <h3 style="color: var(--accent-soft); margin-top: 20px;">Languages</h3>
+    <ul>
+      <li>English (Native)</li>
+      <li>Mandarin (Conversational)</li>
+    </ul>
+  </div>
+
+</details>
+
+</div>
+
+<!-- CONTACT POPUP -->
+<div id="contactModal">
+  <div class="modal-content">
+    <h2>Contact Info</h2>
+
+    <p><strong>Email:</strong> JustinZacharia2005@gmail.com</p>
+    <p><strong>Phone:</strong> 301-525-5071</p>
+
+    <div>
+  <a href="https://www.youtube.com/@justinzacharia5369" target="_blank">
+    <img src="img/Youtube.webp">
+  </a>
+  <a href="https://www.instagram.com/justin.zacharia1/" target="_blank">
+    <img src="img/instagram.avif">
+  </a>
+  <a href="https://www.linkedin.com/in/justin-zacharia/" target="_blank">
+    <img src="img/LinkedIn.webp">
+  </a>
+</div>
+
+    <button id="closeModal">Close</button>
+  </div>
+</div>
+
+<script>
+  const contactBtn = document.getElementById("contactBtn");
+  const contactModal = document.getElementById("contactModal");
+  const closeModal = document.getElementById("closeModal");
+
+  contactBtn.onclick = () => contactModal.style.display = "flex";
+  closeModal.onclick = () => contactModal.style.display = "none";
+
+  window.onclick = (e) => {
+    if (e.target === contactModal) contactModal.style.display = "none";
+  };
+</script>
+
+</body>
+</html>
